@@ -1,0 +1,11 @@
+{
+  "name": "dsh-wave-analysis",
+  "version": "0.1.1",
+  "description": "小时/日/周/月K线图、自动枢轴、手工浪型标注、规则校验及历史快照。",
+  "author": { "name": "Trade OS" },
+  "interface": {
+    "displayName": "波浪分析",
+    "shortDescription": "拐点候选、多方案校验和时空测算",
+    "category": "Productivity"
+  }
+}
